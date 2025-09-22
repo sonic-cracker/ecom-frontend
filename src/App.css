@@ -27,6 +27,15 @@
 .App-link {
   color: #61dafb;
 }
+.custom-green-btn:hover {
+  background-color: transparent !important;
+  color: #198754 !important; /* Bootstrap's success green */
+  border-color: #198754 !important;
+}
+
+.custom-green-btn:hover svg {
+  color: #198754 !important;
+}
 
 @keyframes App-logo-spin {
   from {
